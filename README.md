@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Proyecto de monitoreo de salud de plantas (TinyML + RF)
 
 Este proyecto integra análisis de datos, modelado de aprendizaje automático y despliegue TinyML en hardware embebido para evaluar el estado de salud de plantas a partir de sensores ambientales y de suelo.
@@ -113,3 +114,4 @@ jupyter notebook tinyml_planta.ipynb
 ## 📝 Notas
 - El README se puede complementar con ejemplos concretos de comandos, resultados de entrenamiento y cómo cambiar entre `rf_clasificacion.h`/`rf_regresion.h`.
 - Si quieres, genero `requirements.txt` o `README` en formato bilingüe.
+
